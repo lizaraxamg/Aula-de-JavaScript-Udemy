@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções de CallBack.t</title>
+</head>
+<body>
+    <script>
+        /*
+        function saudacao (nome,callback){
+            console.log("Olá " + nome + "!");
+            callback;
+        }
+
+        function despedida("Tchau, até logo!"){
+            console.log
+        }
+
+        saudacao("Ricardo" despedida)
+        */
+    /*
+        const numeros = [1,2,3,4,5];
+
+        numeros.forEach(function(numero){
+            console.log("O dobro de" + numero + "é" + (numero*2));
+        }) 
+
+        */
+              /*
+        console.log("Início");
+
+        setTimeout(function(){
+            console.log("Essa mensagem aparece depois de 2 segundos.")
+        }, 2000);
+
+        console.log("Fim")
+        */
+           /*
+                   setTimeout(function(){
+            console.log("Etapa 1 concluída");
+            setTimeout(function(){
+                console.log("Etapa 2 concluída");
+                setTimeout(function(){
+                    console.log("Etapa 3 concluída");
+                },1000);
+            }, 1000);
+        }, 1000);
+*/
+
+         function processarDados(dados,callback){
+            console.log("Processando:" + dado );
+            callback(dado);
+         }
+
+         function exibirResultado(dado){
+            console.log("Resultado processado" + dado.ToUpperCase )
+         }  
+
+         processarDados("javaScript", exibirResultado)
+
+
+    </script>
+    
+
+</body>
+</html>

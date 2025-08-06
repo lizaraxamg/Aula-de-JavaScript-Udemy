@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalhando com Datas e Horas usando o date.t</title>
+</head>
+<body>
+   <script>
+    /*
+    let agora = new Date();
+    console.log(agora)
+
+    let dataEspecifica = new Date(2025, 07, 2025);
+    console.log(dataEspecifica) */
+    /*
+
+    let dataHora = new Date(2025, 6, 29, 18, 50, 44);
+    console.log(dataHora);*/
+    /*
+
+    let data = new Date(2025, 2, 10, 14, 30);
+    let ano  = data.getFullYear();
+    let mes  = data.getFullMonth();
+    let dia  = data.getDate()
+    let horas = data.getHours()
+
+
+
+
+    console.log(data)
+    console.log(ano)
+    console.log(mes)
+    console.log(dia)
+    console.log(hora)
+*/
+/*
+let Data =  new Date(2025, 2,  10);
+
+
+data.getFullYear(2030);
+*/
+/*
+let Data1 = new Date(2025, 2, 10);
+let Data2 = new Date(2025, 2, 15);
+
+let diferenca = Data2 - Data1;
+
+console.log(diferenca);
+
+let dias = diferenca/ (1000 * 60 * 60 * 24);
+console.log(dias);*/
+
+let data = new Date(2025, 2, 10, 14, 30);
+
+let dataFormatada = data.toLocaleDateString("pt-BR");
+
+let horaFormatada = data.toLocaleTimeString("pt-BR");
+
+console.log(data);
+console.log(dataFormatada);
+
+
+   </script>
+</body>
+</html>

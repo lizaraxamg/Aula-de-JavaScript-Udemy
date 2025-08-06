@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escopo e Contexto de Funções.</title>
+</head>
+<body>
+    <script>
+        /*
+        let global = "Eu sou global";
+
+        function minhaFuncao() {
+            let local= "Eu sou local!";
+        }
+         
+        console.log(global);
+        */
+         /*
+        minhaFuncao();
+        console.log(this);
+        */
+          /*
+        function mostrarThis() {
+            console.log(This);
+        }
+
+        mostrarThis();
+        */
+
+       /*
+       const nome = {
+        nome: "Ricardo",
+        dizerNome: function() {
+            setTimeout(function(){
+                console.log(this.nome);
+            },1000);
+        }
+       }
+
+       pessoa.dizerNome();
+  */
+    /*
+     const pessoa = {
+        nome: "Ricardo",
+        dizerNome: function() {
+            setTimeout(() => {
+                console.log(this.nome);
+            }, 1000); 
+        }
+     }
+     
+     pessoa.dizerNome();
+     */
+
+     /*
+
+     "use strict";
+
+     function mostrarThis() {
+        console.log(this);
+     }
+
+    mostrarThis();
+    */
+    /*
+    "use strct";
+
+    function userVariavelGlobal() {
+        this.variavel = "Erro!"
+    }
+
+    userVariavelGlobal();
+    */
+    /*
+
+    function mostrarThis() {
+        console.log(this)
+    }
+
+    mostrarThis.call({name:"Ricardo"})
+    */
+
+    /*
+
+    const pessoa = {
+        nome : "Ricardo"
+    }
+
+    function apresentar() {
+        console.log("Meu nome" + this.nome)
+    }
+
+    const apresentarPessoa = apresentar.bind(pessoa)
+
+    apresentarPessoa();
+    */
+    /*
+    const pessoa = {
+        nome: "Ricardo"
+    }
+
+    function apresentarPessoa( ) {
+        console.log(saudação + "meu nome é " + this.name )
+    }
+
+    apresentar.call(pessoa, "Olá")
+    */
+
+    /*
+
+    const pessoa = {nome : "Ricardo"
+    };
+
+    function apresentar(saudação, idade) {
+        console.log(saudação + ", meu nome" + this.nome + idade + "anos.")
+    }
+
+    apresentar.apply(pessoa,{"Oi", 30});
+    */
+
+    
+
+
+    </script>
+    
+</body>
+</html>
