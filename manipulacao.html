@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulação de Objetos e Arrays Aninhadost</title>
+</head>
+<body>
+    <script>
+        
+        const dados = {usuário:{
+            nome: "Ricardo",
+            idade: "28",
+            preferencias: ["musicas", "programação", "filmes"]
+        },
+        historico:[
+            {atividade: "login", data: "2025-09-11"},
+            {atividade: "compra", data: "2025-09-12"}]
+        }
+
+        console.log(dados.usuário.nome);
+
+        console.log(dados.usuário.preferencias[0]);
+        console.log(dados.historico[1].atividade0);
+
+        dado.usuario.idade - 29;
+        console.log(dados.usuario.idade);
+
+        dados.objeto.preferencias.push("viagens");
+        console.log(dados.usuário.preferencias);
+
+        dados.historico.forEach(evento=>{ 
+            console.log( `Atividade: ${evento.atividade}, Data: ${evento.dadta}` )
+        })
+
+        dados.historico.push({atividade: "logout", data: "2025-09-10"});
+        console.log(dados.historico);
+        
+        /*
+        const pedido = [
+            {produto: "notebook", preco: 3500 , quantidade: 1},
+            {produto: "mouse", preco: 150, quantidade: 2},
+            {produto: "teclado", preco: 300, quantidade: 1}
+            ]
+            const total = pedido.reduce((soma, item) => soma + item.preco * item.quantidade, 0);
+
+            console.log(` Total do pedido: R$ ${total}`);
+            */
+
+            function adicionarPreferencia(usuario, novaPreferencia) {
+                usuario.preferencias.push(novaPreferencia);
+                console.log(usuário.preferencias);
+            }
+        adicionarPreferencia(dados.usuário, "esportes)");
+        console.log(dados.usuários.preferencias);
+    </script>
+    
+</body>
+</html>

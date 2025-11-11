@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métodos de Arrays</title>
+</head>
+<body>
+    <script>
+        // Array de numeros
+        const numeros = [1,2,3,4,5];
+
+        //multiplicando cada numero por 2
+        /*
+        const dobrados = numeros.map((numero) => numero * 2);
+        console.log(dobrados);
+        */
+        // array de idades
+        /*
+        const idades = [16, 18, 20 22, 25, 30];
+
+        const maiores = idades.filter((idade) => idade >=10)
+        console.log(maiores);
+        */
+        const valores = [10,20.30,40];
+        const soma = valores.reduce((acumlador,valorActual)=> acumulador + valorActual, 0);
+        console.log(soma);
+        
+
+
+    </script>
+</body>
+</html>

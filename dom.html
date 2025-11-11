@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de DOM/title>
+</head>
+<body>
+    <h1>Exemplo de DOM</h1>
+    <p id="paragrafo">Esse é um exemplo de DOM</p>
+    
+    <ul>
+        <li>primeiro item</li>
+        <li>segundo item</li>
+        <li>terceiro item</li>
+    </ul>
+    <div  id="conteudo"></div>
+    <button></button>
+    <script>
+        //acessar o elemento pelo ID
+        const paragrafo = document.getElementById('paragrafo');
+        
+        //Alterar o texto do paragrafo
+
+        paragrofo.textContent  = 'O texto foi alterado pelo JavaScriptl';
+
+        //Acessar o segundo item da lista 
+        const lista = document.querySelector('ul');
+       // console.log(lista)
+       const segundoItem = lista.children[1];
+       segundoItem.textContent  = 'segundo item modificado';
+
+       const paragrafo  = document.createElement('p');
+       novoParagrafo.textContent = "Esse é um novo paragrafo criado com JavaScript";
+
+       // adicionar um novo paragrafo no div conteudo
+
+       document.getElementById('conteudo').appendChild(novoParagrafo);
+
+       //acessar o elemento e alterar o estilo
+
+       paragrafo.style.color = 'blue';
+
+       //Adicionar evento de botão para remover paragrafo
+
+       document.getElementById('reomver').addEventListener('click', () =>{
+        const paragrafo.remove();
+       }) {
+
+       }
+    </script>
+    
+</body>
+</html>
